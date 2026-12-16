@@ -1,0 +1,10 @@
+name = "SeatSelector";
+picture = "SeatSelector/data/seatsel_logo.paa";
+logo = "SeatSelector/data/seatsel_logo.paa";
+logoSmall = "SeatSelector/data/seatsel_logo.paa";
+logoOver = "SeatSelector/data/seatsel_logo.paa";
+tooltip = "SeatSelector";
+overview = "Pick a vehicle seat from a menu. Created by Claude AI (Anthropic) for AJ45.";
+action = "https://github.com/AJfortyfive/SeatSelector";
+author = "AJ45";
+version = "1.0";
