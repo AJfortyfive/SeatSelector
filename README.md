@@ -1,3 +1,5 @@
+Created by Claude AI (Anthropic) for AJ45.
+
 # SeatSelector
 
 Pick a vehicle seat from a menu instead of hunting for each seat's "Get in" spot.
