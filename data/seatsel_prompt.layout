@@ -1,0 +1,249 @@
+FrameWidgetClass SeatSelRoot {
+ position 0 0
+ size 1 1
+ hexactpos 1
+ vexactpos 1
+ hexactsize 0
+ vexactsize 0
+ ignorepointer 1
+ priority 95
+ {
+  FrameWidgetClass SeatSelPrompt {
+   position 0 0
+   size 350 110
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+   scaled 1
+   {
+    PanelWidgetClass SeatSelBg {
+     position 0 0
+     size 350 80
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     ignorepointer 1
+     scaled 1
+     color 0.314 0.314 0.314 0.627
+     style ActionWidget
+    }
+    FrameWidgetClass SeatSelItemRow {
+     position 0 0
+     size 350 40
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     ignorepointer 1
+     scaled 1
+     {
+      TextWidgetClass SeatSelCount {
+       position 0 0
+       size 60 16
+       valign center_ref
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       ignorepointer 1
+       scaled 1
+       text ""
+       font "gui/fonts/sdf_MetronBook24"
+       "shadow size" 3
+       "shadow offset" 2 2
+       "exact text" 1
+       "exact text size" 14
+       "text halign" center
+       "text valign" center
+      }
+      TextWidgetClass SeatSelTitle {
+       position 70 0
+       size 270 16
+       valign center_ref
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       ignorepointer 1
+       scaled 1
+       text ""
+       font "gui/fonts/sdf_MetronBook72"
+       "shadow size" 3
+       "shadow color" 0 0 0 1
+       "exact text" 0
+       "text valign" center
+      }
+     }
+    }
+    FrameWidgetClass SeatSelSeatRow {
+     position 0 40
+     size 350 40
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     ignorepointer 1
+     scaled 1
+     {
+      FrameWidgetClass SeatSelArrows {
+       position 3 0
+       size 8 16
+       valign center_ref
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       ignorepointer 1
+       scaled 1
+       {
+        ImageWidgetClass SeatSelArrowUp {
+         position 0 -5
+         size 8 8
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         ignorepointer 1
+         scaled 1
+         image0 "set:dayz_gui image:specialization_arrow"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "flip v" 1
+         filter 1
+        }
+        ImageWidgetClass SeatSelArrowDown {
+         position 0 5
+         size 8 8
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         ignorepointer 1
+         scaled 1
+         image0 "set:dayz_gui image:specialization_arrow"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         filter 1
+        }
+       }
+      }
+      FrameWidgetClass SeatSelKey {
+       position 10 0
+       size 40 40
+       valign center_ref
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       ignorepointer 1
+       scaled 1
+       {
+        ImageWidgetClass SeatSelKeyFrame {
+         position 0 0
+         size 40 40
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         ignorepointer 1
+         scaled 1
+         fixaspect inside
+         image0 "set:dayz_gui image:key_icon"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         filter 1
+        }
+        TextWidgetClass SeatSelKeyText {
+         position 0 0
+         size 22 22
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         ignorepointer 1
+         scaled 1
+         text "Y"
+         font "gui/fonts/sdf_MetronBook72"
+         "outline size" 1
+         "shadow size" 3
+         "shadow offset" 2 2
+         "bold text" 1
+         "exact text" 0
+         "text halign" center
+         "text valign" center
+        }
+       }
+      }
+      TextWidgetClass SeatSelSeat {
+       position 70 0
+       size 270 16
+       valign center_ref
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       ignorepointer 1
+       scaled 1
+       text ""
+       font "gui/fonts/sdf_MetronBook72"
+       "shadow size" 3
+       "shadow color" 0 0 0 1
+       "shadow offset" 2 2
+       "exact text" 0
+       "text valign" center
+      }
+     }
+    }
+    TextWidgetClass SeatSelNote {
+     position 70 82
+     size 270 13
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     ignorepointer 1
+     scaled 1
+     color 0.78 0.78 0.78 1
+     text ""
+     font "gui/fonts/sdf_MetronBook72"
+     "shadow size" 3
+     "shadow color" 0 0 0 1
+     "shadow offset" 2 2
+     "exact text" 0
+     "text valign" center
+    }
+   }
+  }
+  ImageWidgetClass SeatSelMarker {
+   visible 0
+   position 0 0
+   size 12 12
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+   scaled 1
+   color 1 1 1 0.9
+   image0 "set:dayz_gui image:circle"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   filter 1
+  }
+ }
+}

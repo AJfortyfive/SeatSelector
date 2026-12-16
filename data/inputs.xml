@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!-- SeatSelector key. Joins vanilla's own "Vehicle" keybind tab (sorting "vehicle", bin\constants.xml): DayZ merges
+     sortings that share a name, so no extra tab. Default Y: unbound in vanilla. -->
+<modded_inputs>
+    <inputs>
+        <actions>
+            <input name="UASeatSelMenu" loc="Vehicle seats (look at a vehicle, or while seated)" />
+        </actions>
+        <sorting name="vehicle" loc="STR_Movement_Vehicle_Sensitivity">
+            <input name="UASeatSelMenu" />
+        </sorting>
+    </inputs>
+    <preset>
+        <input name="UASeatSelMenu">
+            <btn name="kY"></btn>
+        </input>
+    </preset>
+</modded_inputs>

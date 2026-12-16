@@ -1,0 +1,8 @@
+# packer / editor leftovers
+*.bak
+*.log
+*.pbo
+*.bisign
+*.bikey
+*.biprivatekey
+Thumbs.db

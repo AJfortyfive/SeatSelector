@@ -1,0 +1,72 @@
+ButtonWidgetClass SeatSelRow {
+ position 0 0
+ size 246 22
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 1 1 1 1
+ style Empty
+ {
+  PanelWidgetClass SeatSelRowBg {
+   position 0 0
+   size 1 1
+   hexactpos 1
+   vexactpos 1
+   hexactsize 0
+   vexactsize 0
+   ignorepointer 1
+   color 0.25 0.25 0.25 0.6
+   style rover_sim_colorable
+  }
+  TextWidgetClass SeatSelRowNum {
+   position 0 0
+   size 26 22
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+   color 1 1 1 1
+   text ""
+   font "gui/fonts/sdf_MetronBook24"
+   "exact text" 1
+   "exact text size" 14
+   "text halign" center
+   "text valign" center
+  }
+  TextWidgetClass SeatSelRowName {
+   position 28 0
+   size 132 22
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+   color 1 1 1 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 13
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass SeatSelRowState {
+   position 6 0
+   size 84 22
+   halign right_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+   color 1 1 1 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" right
+   "text valign" center
+  }
+ }
+}

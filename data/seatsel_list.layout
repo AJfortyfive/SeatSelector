@@ -1,0 +1,97 @@
+FrameWidgetClass SeatSelRoot {
+ position 0 0
+ size 1 1
+ hexactpos 1
+ vexactpos 1
+ hexactsize 0
+ vexactsize 0
+ priority 95
+ {
+  ButtonWidgetClass SeatSelBackdrop {
+   position 0 0
+   size 1 1
+   hexactpos 1
+   vexactpos 1
+   hexactsize 0
+   vexactsize 0
+   priority 0
+   color 0 0 0 0
+   style Empty
+  }
+  FrameWidgetClass SeatSelPanel {
+   position 100 100
+   size 266 300
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   priority 50
+   {
+    PanelWidgetClass SeatSelBg {
+     position 0 0
+     size 1 1
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 0
+     ignorepointer 1
+     color 0.055 0.063 0.071 0.88
+     style rover_sim_colorable
+    }
+    PanelWidgetClass SeatSelHdr {
+     position 0 0
+     size 1 28
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 1
+     ignorepointer 1
+     color 0.137 0.31 0.176 0.95
+     style rover_sim_colorable
+    }
+    TextWidgetClass SeatSelTitle {
+     position 10 0
+     size 0.94 28
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 1
+     ignorepointer 1
+     color 1 1 1 1
+     text ""
+     font "gui/fonts/sdf_MetronBook24"
+     "exact text" 1
+     "exact text size" 15
+     "text halign" left
+     "text valign" center
+    }
+    FrameWidgetClass SeatSelRows {
+     position 8 34
+     size 250 240
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+    }
+    TextWidgetClass SeatSelHint {
+     position 10 3
+     size 0.94 22
+     halign left
+     valign bottom_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 1
+     ignorepointer 1
+     color 0.8 0.8 0.8 1
+     text ""
+     font "gui/fonts/sdf_MetronLight24"
+     "exact text" 1
+     "exact text size" 13
+     "text halign" left
+     "text valign" center
+    }
+   }
+  }
+ }
+}
