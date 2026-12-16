@@ -61,7 +61,7 @@ with its own copy. Restart the server after editing the file.
 
 ## License
 
-DayZ Public License (DPL): credit required, no commercial use, DayZ only. See `LICENSE` and
-https://www.bohemia.net/en/licenses/dayz-public-license-dpl
+CC BY-NC 4.0: use, change and share it for anything non-commercial; give credit. See `LICENSE` and
+https://creativecommons.org/licenses/by-nc/4.0/
 
 Author: AJ45
